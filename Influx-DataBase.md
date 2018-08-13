@@ -8,6 +8,8 @@ https://www.influxdata.com/blog/running-the-tick-stack-on-windows\
 Once everything is installed from this webpage, several command prompts must be open in order for the service to work. I decided to use [Node-Red](https://github.com/UVAdMIST/stormwater-iot/wiki/Node-red) rather than Telegraf for time series data collection from The Things Network.
 
 cmd ---> cd C:\Program Files\InfluxDB ---> influxd.exe
+
 cmd ---> cd C:\Program Files\InfluxDB ---> influx.exe
+
 cmd as admin ---> cd C:\Program Files\Chronograf ---> chronograf.exe
 
