@@ -1,1 +1,5 @@
-words
+![alt-tag](https://github.com/UVAdMIST/stormwater-iot/blob/master/images/sensor.jpg)
+
+All the hardware I used was given to me by the city of Norfolk and was used for a previous application. The parts mentioned in the README, the MB7092, Adafruit Feather 32u4 LoRa, and The Things Network Gateway are probably the most essential components and the ones I had to program or understand more in depth. Many of the components are generic and I simply ran with it and had no crafty skills needed on my part other than putting it all together. A battery and its components will be needed as well as a solar panel and all the components that seal up the sensor and make it a complete entity. I also reused the antenna that was present to begin with but as mentioned in the README, wires needed to be soldered in a certain order and a tutorial can be found there that displays the entire path I took.
+
+![alt-tag](https://github.com/UVAdMIST/stormwater-iot/blob/master/images/sensor_inside.jpg)
